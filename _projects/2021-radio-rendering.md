@@ -1,5 +1,6 @@
 ---
 layout: project
+category: Academic
 title: Actuator Optimization
 description: Design Optimization Problem 
 technologies: [N/A]

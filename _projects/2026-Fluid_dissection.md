@@ -1,5 +1,6 @@
 ---
 layout: project
+category: Academic
 title: Fluid Mechanics Dissection 
 description: Fluid Mechanical Dissection 
 technologies: []

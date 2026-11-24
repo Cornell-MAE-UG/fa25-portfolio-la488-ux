@@ -1,5 +1,6 @@
 ---
 layout: project
+category: Academic
 title: Heat Exchanger Lab
 description: Analyzing Devices Using Thermodynamic Principles
 technologies: [Heat Exchanger]

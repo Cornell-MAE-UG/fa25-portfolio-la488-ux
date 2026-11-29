@@ -204,11 +204,10 @@ footer {
 /* Wider main content area */
 
 main.container {
-  max-width: 1100px;
+  max-width: 750px;
   padding-left: 24px;
   padding-right: 24px;
 }
-
 /* Portfolio introduction */
 
 .portfolio-intro {
@@ -302,4 +301,26 @@ main.container {
   margin-top: auto;
 }
 
+.experience-role {
+  margin-bottom: 14px;
+}
+
+.experience-role strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.experience-role span {
+  display: block;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+main h1 {
+  font-size: 2rem;
+}
+
+main h2 {
+  font-size: 1.5rem;
+}
 

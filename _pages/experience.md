@@ -8,7 +8,10 @@ permalink: /experience/
 
 ## Cornell Organic Robotics Lab
 
-**Research Assistant | March 2026 – Present**
+<p class="experience-role">
+  <strong>Research Assistant</strong>
+  <span>March 2026 – Present</span>
+</p>
 
 Researching origami-inspired wave-energy harvesting systems through mechanical design, experimental characterization, and computational modeling.
 
@@ -19,9 +22,12 @@ Researching origami-inspired wave-energy harvesting systems through mechanical d
 
 ---
 
-## Stealth Robotics Startup
+## Braid Robotics
 
-**Engineering Intern | June 2026 – August 2026**
+<p class="experience-role">
+  <strong>Engineering Intern</strong>
+  <span>June 2026 – August 2026</span>
+</p>
 
 Contributed to the mechanical redesign of a handheld Universal Manipulation Interface (UMI) for robotic demonstration collection.
 
@@ -34,7 +40,10 @@ Contributed to the mechanical redesign of a handheld Universal Manipulation Inte
 
 ## Cornell Cup Robotics
 
-**Mechanical Engineer | September 2026 – Present**
+<p class="experience-role">
+  <strong>Mechanical Engineer</strong>
+  <span>Sept 2026 – Present</span>
+</p>
 
 Designing and prototyping mechanical components for a robotic ball-handling mechanism.
 
@@ -46,7 +55,10 @@ Designing and prototyping mechanical components for a robotic ball-handling mech
 
 ## NASA L'SPACE Mission Concept Academy
 
-**Mechanical Engineer, Subsystem Member | January 2026 – May 2026**
+<p class="experience-role">
+  <strong>Mechanical Engineer</strong>
+  <span>Jan 2026 – May 2026</span>
+</p>
 
 Contributed to the mechanical subsystem design of a lunar rover intended for exploration of permanently shadowed regions.
 
@@ -59,7 +71,10 @@ Contributed to the mechanical subsystem design of a lunar rover intended for exp
 
 ### Northeastern Robotics & Intelligent Vehicles Lab
 
-**Part-Time Research Assistant | June 2026 – August 2026**
+<p class="experience-role">
+  <strong>Research Assistant</strong>
+  <span>June 2026 – August 2026</span>
+</p>
 
 Supported preliminary mechanical design exploration and CAD modifications for a wrist-mounted motion-capture interface associated with the HASHI robotic system.
 

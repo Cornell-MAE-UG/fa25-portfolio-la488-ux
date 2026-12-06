@@ -4,6 +4,7 @@ title: Torque Wrench Design & Finite Element Analysis
 description: Mechanical design optimization, material selection, fracture and fatigue analysis, and finite element validation of a torque wrench.
 category: Academic
 technologies: [ANSYS, MATLAB, CAD, Granta EduPack]
+image: /assets/images/torque-wrench/TotalStress.png
 hide_header_image: true
 permalink: /projects/torque-wrench/
 ---

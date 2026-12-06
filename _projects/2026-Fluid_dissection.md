@@ -5,6 +5,8 @@ title: Fluid Mechanics Dissection
 description: Fluid Mechanical Dissection 
 technologies: []
 image: 
+category: Academic
+priority: 50
 
 ---
 

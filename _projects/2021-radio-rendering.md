@@ -5,6 +5,8 @@ title: Actuator Optimization
 description: Design Optimization Problem 
 technologies: [N/A]
 image: /assets/images/portfolio1.1.jpg
+category: Academic
+priority: 100
 ---
 
 For our statics class, we were asked to design a system involving 3 pins, an actuator of our choice, and a rigid bar. The goal of the design was to maximize the amount of weight the actuator could push up to the highest possible height given  restrains of a design space of 150 cm wide by 50 cm high and the requirement that atleast two pins be connected to the ground. Our design choices were focused on the choice of actuator, the placement of the actuator, where to place the weight on the bar, where to connect the bar to the actuator, and the length of the bar. 

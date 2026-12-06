@@ -7,6 +7,8 @@ technologies: [ANSYS, MATLAB, CAD, Granta EduPack]
 image: /assets/images/torque-wrench/TotalStress.png
 hide_header_image: true
 permalink: /projects/torque-wrench/
+category: Academic
+priority: 30
 ---
 
 <p><strong>MAE 3270 — Mechanics of Materials | Fall 2026</strong></p>

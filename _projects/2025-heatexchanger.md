@@ -5,6 +5,8 @@ title: Heat Exchanger Lab
 description: Analyzing Devices Using Thermodynamic Principles
 technologies: [Heat Exchanger]
 image: /assets/images/heatexchanger.2.jpg
+category: Academic
+priority: 90
 ---
 
 For our Thermodynamics class, we were tasked with analyzing a device from a thermodynamic perspective. I attended a heat-exchanger lab. 

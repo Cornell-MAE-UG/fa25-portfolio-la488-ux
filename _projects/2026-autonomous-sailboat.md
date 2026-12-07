@@ -1,28 +1,55 @@
 ---
 layout: project
 title: Autonomous Sailboat Control
-description: Dynamic modeling and feedback control of an autonomous sailboat for waypoint tracking under environmental disturbances.
+description: Dynamic modeling, feedback control, and interactive simulation of an autonomous sailboat.
 category: Academic
 priority: 10
-technologies: [MATLAB, State-Space Modeling, Control Systems]
+technologies: [MATLAB, JavaScript, State-Space Modeling, Control Systems]
 hide_header_image: true
 permalink: /projects/autonomous-sailboat/
 ---
 
-**M&AE 3260 — System Dynamics and Control | Fall 2026**
+<p><strong>M&AE 3260 — System Dynamics and Control</strong><br>
+Fall 2026</p>
 
 ## Project Overview
 
-## Physical Modeling and Assumptions
+This project investigates the dynamic modeling and feedback control of an autonomous sailboat navigating through waypoints under environmental disturbances.
 
-## Equations of Motion
+## Interactive Simulation
 
-## State-Space Representation
+Sailboat Studio is an interactive simulation developed to visualize sailboat dynamics and evaluate different control strategies.
 
-## Open-Loop Analysis
+<div class="simulation-container">
+  <iframe
+    src="{{ '/assets/simulations/sailboat_studio.html' | relative_url }}"
+    title="Sailboat Studio"
+    loading="lazy"
+    allowfullscreen>
+  </iframe>
+</div>
 
-## Feedback Control Design
 
-## MATLAB Simulation and Results
+### Simulation Features
 
-## Technical Report
+- Open-loop, P, PI, PD, and PID control
+- Adjustable controller gains
+- Variable wind disturbances
+- Custom waypoint trajectories
+- Real-time heading and rudder telemetry
+- CSV data export
+
+<p style="margin: 25px 0;">
+  <a href="{{ '/assets/simulations/sailboat_studio.html' | relative_url }}"
+     target="_blank"
+     rel="noopener noreferrer"
+     style="display: inline-block; background: #3a3f58; color: white; padding: 12px 24px; border-radius: 6px; text-decoration: none;">
+    Launch Sailboat Studio &rarr;
+  </a>
+</p>
+
+## Project Status
+
+Currently in development. The complete mathematical model,
+controller design, simulation results, and technical report
+will be added upon completion.

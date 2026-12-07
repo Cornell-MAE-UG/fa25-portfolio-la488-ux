@@ -376,3 +376,26 @@ main.container img {
     height: 1600px;
   }
 }
+
+/* Project videos */
+
+.project-video {
+  margin: 25px auto;
+  max-width: 100%;
+  text-align: center;
+}
+
+.project-video video {
+  display: block;
+  width: 100%;
+  max-height: 500px;
+  background: #000;
+  border-radius: 8px;
+}
+
+.project-video figcaption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+}

@@ -22,7 +22,7 @@ Sailboat Studio is an interactive simulation developed to visualize sailboat dyn
 
 <div class="simulation-container">
   <iframe
-    src="{{ '/assets/simulations/sailboat_studio.html' | relative_url }}"
+    src="{{ '/assets/simulations/sailboat_studio_updated.html' | relative_url }}"
     title="Sailboat Studio"
     loading="lazy"
     allowfullscreen>
@@ -50,6 +50,18 @@ Sailboat Studio is an interactive simulation developed to visualize sailboat dyn
 
 ## Project Status
 
-Currently in development. The complete mathematical model,
-controller design, simulation results, and technical report
-will be added upon completion.
+<h2>Technical Report</h2>
+
+<embed
+  src="{{ '/assets/autonomous-sailboat/MAE3260_FinalGroupWork_report.docx.pdf' | relative_url }}#toolbar=1"
+  type="application/pdf"
+  width="100%"
+  height="900px"
+  style="border: 1px solid #ddd; border-radius: 8px;">
+
+<p style="text-align: center;">
+  <a href="{{ '/assets/autonomous-sailboat/MAE3260_FinalGroupWork_report.docx.pdf' | relative_url }}"
+     target="_blank" rel="noopener noreferrer">
+    View Full Technical Report &rarr;
+  </a>
+</p>

@@ -6,6 +6,7 @@ category: Academic
 priority: 10
 technologies: [MATLAB, JavaScript, State-Space Modeling, Control Systems]
 hide_header_image: true
+image: /assets/images/autonomous-sailboat/Sailboat.png
 permalink: /projects/autonomous-sailboat/
 ---
 

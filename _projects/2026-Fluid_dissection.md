@@ -4,7 +4,7 @@ category: Academic
 title: Fluid Mechanics Dissection 
 description: Fluid Mechanical Dissection 
 technologies: []
-image: 
+image: /assets/images/FMD/fs90r.png
 category: Academic
 priority: 50
 

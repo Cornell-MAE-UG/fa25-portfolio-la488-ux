@@ -127,7 +127,7 @@ This difference may be attributed to the simplified geometry and idealized bound
 
 *Figure 4. Isometric CAD view of the redesigned torque wrench.*
 
-![Dimensioned torque wrench schematic]({{ '/assets/images/torque-wrench/Redesigned Torque Wrench Engineering Drawing.png' | relative_url }})
+![Dimensioned torque wrench schematic]({{ '/assets/images/torque-wrench/Engineering Wrench Drawing with 0.050-Inch Fillets.png' | relative_url }})
 
 *Figure 4b. Dimensioned schematic of the redesigned torque wrench. All dimensions are in inches.*
 

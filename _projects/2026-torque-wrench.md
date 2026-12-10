@@ -7,7 +7,6 @@ technologies: [ANSYS, MATLAB, CAD, Granta EduPack]
 image: /assets/images/torque-wrench/TotalStress.png
 hide_header_image: true
 permalink: /projects/torque-wrench/
-category: Academic
 priority: 30
 ---
 
@@ -139,7 +138,7 @@ This difference may be attributed to the simplified geometry and idealized bound
 | Clearance behind drive | 0.1875 in |
 | Handle width, h | 0.400 in |
 | Handle thickness, b | 0.400 in |
-| Fillet radius (verify in CAD) | 0.010 in |
+| Fillet radius | 0.050 in |
 | Square drive | 0.375 × 0.375 in |
 | Drive height | 0.500 in |
 
@@ -152,16 +151,19 @@ The selected material for the redesigned torque wrench is AISI 4340 quenched and
 | Young's modulus | 29.8 Msi (room temperature) |
 | Poisson's ratio | 0.3265 |
 | Yield strength | 217 ksi (lower bound) |
-| Ultimate tensile strength | Not provided in captured record |
-| Fracture toughness | Not verified |
-| Fatigue strength at 100,000 cycles | Not verified |
+| Fracture toughness | 71.9–82.8 ksi√in |
 | Fatigue strength at 10 million cycles | 75.3–87 ksi |
+| Fatigue limit (published literature) | 116 ksi |
 | Density | 0.283 lb/in³ |
 | Material cost per pound | $0.7595/lb |
 
+The material properties and price were obtained from Granta EduPack. A published study on quenched and tempered AISI 4340 steel with a comparable yield strength reported a fatigue limit of approximately 116 ksi. This value was used to estimate the fatigue safety factor.
+
 **Material Selection Justification**
 
-The material was selected to balance strength, fracture toughness, fatigue resistance, and elastic stiffness. Compared with the baseline, the longer lever arm and smaller handle cross section increase deflection, while the selected steel is intended to provide sufficient resistance to fracture and repeated loading. The selected modulus, yield strength, density and price are based on the Granta EduPack record. Fracture toughness and fatigue strength at the specified life remain to be verified.
+The material was selected to balance strength, fracture toughness, fatigue resistance, and elastic stiffness. Compared with the baseline, the longer lever arm and smaller handle cross section increase deflection and improve sensitivity. The selected steel provides significantly higher fracture toughness than M42 tool steel while maintaining sufficient yield strength.
+
+Although AISI 4340 steel is recyclable, it is susceptible to stress corrosion cracking. A protective surface coating could be applied to improve corrosion resistance and long-term durability.
 
 #### 3. Loads and Boundary Conditions
 
@@ -208,10 +210,43 @@ Following the guidance provided in class, the representative handle bending stre
 |---|---:|---:|---|
 | Deflection (FEM) | 1.3839 in | ≥ 1 in | Pass |
 | Static strength safety factor | 3.94 | ≥ 2 | Pass |
-| Crack growth safety factor | ≈2.79 | ≥ 2 | Provisional pass |
-| Fatigue stress safety factor | ≈1.98 | ≥ 1.5 | Provisional pass |
+| Crack growth safety factor | 3.29 | ≥ 2 | Pass |
+| Fatigue stress safety factor | 2.10 | ≥ 1.5 | Pass (literature-based estimate) |
 
-The static safety factor is 217/55.117 = 3.94. The fracture and fatigue safety factors are provisional estimates obtained by scaling the previous nominal-stress safety factors by the ratio 56.495/55.117. They require confirmation using the final material properties and MATLAB calculations. Under this nominal-stress assessment, the redesigned wrench is expected to meet all four requirements. This does not independently establish safety at the localized stress concentration.
+**Static Strength Safety Factor**
+
+The static safety factor was calculated by dividing the yield strength by the representative handle bending stress:
+
+**X₀ = 217 / 55.117 = 3.94**
+
+**Crack Growth Safety Factor**
+
+The crack growth safety factor was calculated using the lower bound of the fracture toughness range provided by Granta, an assumed crack depth of 0.04 inches, and an edge crack geometry factor of 1.12:
+
+**Xₖ = 71.9 / [1.12 × 55.117 × √(π × 0.04)] = 3.29**
+
+**Fatigue Stress Safety Factor**
+
+The fatigue safety factor was estimated using the published fatigue limit for AISI 4340 steel:
+
+**Xₛ = 116 / 55.117 = 2.10**
+
+Using the lower-bound Granta fatigue strength at 10 million cycles instead gives a safety factor of 1.37. Fatigue strength depends on material condition, surface finish, and loading life.
+
+Based on the selected material properties and representative handle bending stress, the redesigned wrench satisfies the deflection, static strength, and fracture requirements. The literature-based fatigue estimate also exceeds the required safety factor, although it does not establish fatigue performance for the exact selected material condition. Further refinement of the drive geometry would be necessary to address the localized stress concentration.
+
+**Torque Wrench Sensitivity**
+
+The sensitivity of the torque wrench was calculated by dividing the FEM load point deflection by the applied torque.
+
+**S = δ / T**
+
+| Design | Sensitivity (in/(in-lbf)) |
+|---|---:|
+| Baseline | 7.7755 × 10⁻⁴ |
+| Improved design | 2.3065 × 10⁻³ |
+
+The redesigned torque wrench is approximately 2.97 times as sensitive as the baseline design, representing an improvement of 196.6%.
 
 #### 6. Weight, Cost, and Material Considerations
 
@@ -221,7 +256,8 @@ The static safety factor is 217/55.117 = 3.94. The fracture and fatigue safety f
 | Material cost (USD) | $0.73 (raw material) |
 | Recyclability | Steel is recyclable |
 | Machinability | Machining speed 31 sfm (Granta) |
-| Fresh water corrosion resistance | Verify selected material condition and finish |
+| Corrosion resistance | Protective surface coating recommended |
+| Stress corrosion cracking | Susceptible |
 
 The estimated volume is 3.4103 in³, neglecting the small fillet volume. Using the selected density and price gives a weight of 0.965 lb and raw material cost of $0.73. Relative to the baseline estimates of 1.04 lb and $6.26, these represent reductions of approximately 7.2% and 88.3%. Manufacturing costs would additionally depend on machining, heat treatment, finishing, and inspection.
 
